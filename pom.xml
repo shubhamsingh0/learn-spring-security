@@ -8,10 +8,14 @@
 		<version>3.5.5</version>
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
+	<modules>
+		<module>authorization-server</module>
+	</modules>
 	<groupId>com.security</groupId>
 	<artifactId>learn-spring-secuirty</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
-	<name>learn-spring-secuirty</name>
+    <packaging>pom</packaging>
+    <name>learn-spring-secuirty</name>
 	<description>Demo project for Spring Boot</description>
 	<url/>
 	<licenses>
@@ -20,7 +24,7 @@
 	<developers>
 		<developer/>
 	</developers>
-	<scm>
+    <scm>
 		<connection/>
 		<developerConnection/>
 		<tag/>
